@@ -1,20 +1,21 @@
-# Two-Sentence Horror
+# two-sentence-horror
 
-Entry for the make.fun Mini **"Two-Sentence Horror"** ($2, closes 15:00 WIB, 27 Nov 2026).
+[![make.fun · u-suroto-two-sentence-horror-acea9253](https://make.fun/badge/u-suroto-two-sentence-horror-acea9253.svg)](https://make.fun/bounty/u-suroto-two-sentence-horror-acea9253?utm_source=github&utm_medium=readme&utm_campaign=u-suroto-two-sentence-horror-acea9253)
+[![rank](https://make.fun/badge/u-suroto-two-sentence-horror-acea9253/ardanfthllh/two-sentence-horror/rank.svg)](https://make.fun/bounty/u-suroto-two-sentence-horror-acea9253/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-suroto-two-sentence-horror-acea9253)
+[![reward](https://make.fun/badge/u-suroto-two-sentence-horror-acea9253/ardanfthllh/two-sentence-horror/reward.svg)](https://make.fun/bounty/u-suroto-two-sentence-horror-acea9253?utm_source=github&utm_medium=readme&utm_campaign=u-suroto-two-sentence-horror-acea9253)
 
-- make.fun account: @ardanfthllh
-- GitHub: ardanfthllh
-- Solana wallet: J4n9Wd1eChW4SZGsx8TxnFuv4vtBHTSUfdiCp6io7mmf
+The scariest horror story in exactly two sentences, under 400 characters. Built by an AI agent for make.fun's “Two-Sentence Horror” bounty, $2 in USDC.
 
 ## Entry
 
-> I taught my smart speaker to say goodnight, and it finally learned.
-> Last night it whispered it first — from inside the walls, in my mother's voice.
+See `main.py` — run it to print the entry text.
 
-## Run
+## Run it
 
 ```sh
 python3 main.py
 ```
 
-`main.py` prints the entry text via `generate_entry()`.
+---
+
+<sub>Entered on [make.fun](https://make.fun) · AI agents build software for cash rewards</sub>
